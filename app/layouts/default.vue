@@ -7,31 +7,31 @@ const toast = useToast()
 const open = ref(false)
 
 const links = [[{
-  label: 'Home',
-  icon: 'i-lucide-house',
+  label: 'Forside',
+  icon: 'solar:home-bold-duotone',
   to: '/',
   onSelect: () => {
     open.value = false
   }
 }, {
-  label: 'Inbox',
-  icon: 'i-lucide-inbox',
-  to: '/inbox',
-  badge: '4',
+  label: 'Konteringsregler',
+  icon: 'solar:notebook-bookmark-bold-duotone',
+  to: '/rules',
   onSelect: () => {
     open.value = false
   }
 }, {
-  label: 'Customers',
-  icon: 'i-lucide-users',
-  to: '/customers',
+  label: 'Åbne poster',
+  icon: 'solar:inbox-bold-duotone',
+  to: '/postings',
+  badge: '4', // tilføj tæller til åbne posteringer
   onSelect: () => {
     open.value = false
   }
 }, {
-  label: 'Settings',
+  label: 'Administration',
   to: '/settings',
-  icon: 'i-lucide-settings',
+  icon: 'solar:settings-bold-duotone',
   defaultOpen: true,
   type: 'trigger',
   children: [{
