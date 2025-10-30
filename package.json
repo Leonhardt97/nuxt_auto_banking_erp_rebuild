@@ -18,12 +18,18 @@
     "@unovis/vue": "^1.6.1",
     "@vueuse/nuxt": "^13.9.0",
     "date-fns": "^4.1.0",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.44.7",
     "nuxt": "^4.2.0",
+    "pg": "^8.16.3",
     "zod": "^4.1.12"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.9.0",
+    "@types/pg": "^8.15.6",
+    "drizzle-kit": "^0.31.6",
     "eslint": "^9.38.0",
+    "tsx": "^4.20.6",
     "typescript": "^5.9.3",
     "vue-tsc": "^3.1.2"
   },
