@@ -8,7 +8,7 @@ const { isNotificationsSlideoverOpen } = useDashboard()
 const items = [[{
   label: 'New mail',
   icon: 'i-lucide-send',
-  to: '/rules'
+  to: '/inbox'
 }, {
   label: 'New customer',
   icon: 'i-lucide-user-plus',

@@ -170,16 +170,7 @@ function deleteRule(rule: any) {
         </template>
         
         <template #trailing>
-          <div class="flex items-center gap-3">
-            <UBadge :label="filteredRules.length" variant="subtle" />
-            <UButton 
-              label="Ny regel" 
-              icon="i-lucide-plus"
-              color="primary"
-              size="sm"
-              @click="createNewRule"
-            />
-          </div>
+          <CreateRuleModal />
         </template>
 
         <template #right>
